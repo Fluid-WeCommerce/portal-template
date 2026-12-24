@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@fluid-app/portal-sdk':
-        specifier: 0.1.1483
-        version: 0.1.1483(@hookform/resolvers@5.9.2(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.5))(@preact/signals-core@1.14.3)(@tanstack/react-query@5.108.9(@types/react@19.3.4)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(lucide-react@0.575.0(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(zod@4.6.5)(zustand@5.1.1(@types/react@19.3.4)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))
+        specifier: 0.1.1484
+        version: 0.1.1484(@hookform/resolvers@5.9.2(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.5))(@preact/signals-core@1.14.3)(@tanstack/react-query@5.108.9(@types/react@19.3.4)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(lucide-react@0.575.0(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(zod@4.6.5)(zustand@5.1.1(@types/react@19.3.4)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))
       '@hookform/resolvers':
         specifier: ^5.2.2
         version: 5.9.2(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.5)
@@ -40,8 +40,8 @@ importers:
         specifier: 0.1.822
         version: 0.1.822
       '@fluid-app/fluid-cli-portal':
-        specifier: 0.1.1221
-        version: 0.1.1221(@fluid-app/fluid-cli@0.1.822)(jiti@2.7.0)(lightningcss@1.33.0)
+        specifier: 0.1.1222
+        version: 0.1.1222(@fluid-app/fluid-cli@0.1.822)(jiti@2.7.0)(lightningcss@1.33.0)
       '@tailwindcss/vite':
         specifier: ^4.0.0
         version: 4.3.5(vite@6.4.6(jiti@2.7.0)(lightningcss@1.33.0)(tsx@4.23.16))
@@ -468,8 +468,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fluid-app/fluid-cli-portal@0.1.1221':
-    resolution: {integrity: sha512-6TZt75dTSSaRv7ykidBEs889FzNuIdv7fPKYU2NoVr/gsH5NqGPj1VwT/hqTB71/oRkYBjyluwBJoy2lNa/SfA==}
+  '@fluid-app/fluid-cli-portal@0.1.1222':
+    resolution: {integrity: sha512-y9OOZgu3K6wd5HsBwUlWYQixJwxAw31Lzajxu6nq5zeZJHZ7l4PsMz0402ua49WXqPQJpa8FWDa79VY+ZQBrfQ==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       '@fluid-app/fluid-cli': '>=0.1.813 <0.2.0'
@@ -479,8 +479,8 @@ packages:
     engines: {node: '>=24.0.0'}
     hasBin: true
 
-  '@fluid-app/portal-sdk@0.1.1483':
-    resolution: {integrity: sha512-7k8/Ox9u2ySyfYMwPMSWeBq2xmnJDOYNo0nElLD9LyWou17X2f6JpZ0VzA0dC39U6alfXe3h8H8D1ZioKBtMoQ==}
+  '@fluid-app/portal-sdk@0.1.1484':
+    resolution: {integrity: sha512-1Aq1eLGt/P8TxVPAXm7sze+DwYC1xp9XLYEd0gLXJ3U9r1Q3h0/B/Uy7E/l+UqsyLGEjZ0ixQgmnH8yWQBI4cA==}
     peerDependencies:
       '@hookform/resolvers': ^5.2.2
       '@tanstack/react-query': ^5.90.11
@@ -1566,8 +1566,8 @@ packages:
   neo-async@2.6.2:
     resolution: {integrity: sha512-Yd3UES5mWCSqR+qNT93S3UoYUkqAZ9lLg8a7g9rimsWmYGK8cVToA4/sF3RrshdyV3sAGMXVUmpMYOw+dLpOuw==}
 
-  node-releases@2.0.70:
-    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
+  node-releases@2.0.71:
+    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
     engines: {node: '>=18'}
 
   npm-run-path@5.3.0:
@@ -2152,7 +2152,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fluid-app/fluid-cli-portal@0.1.1221(@fluid-app/fluid-cli@0.1.822)(jiti@2.7.0)(lightningcss@1.33.0)':
+  '@fluid-app/fluid-cli-portal@0.1.1222(@fluid-app/fluid-cli@0.1.822)(jiti@2.7.0)(lightningcss@1.33.0)':
     dependencies:
       '@fluid-app/fluid-cli': 0.1.822
       chalk: 5.6.2
@@ -2186,7 +2186,7 @@ snapshots:
       ora: 8.2.0
       prompts: 2.4.2
 
-  '@fluid-app/portal-sdk@0.1.1483(@hookform/resolvers@5.9.2(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.5))(@preact/signals-core@1.14.3)(@tanstack/react-query@5.108.9(@types/react@19.3.4)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(lucide-react@0.575.0(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(zod@4.6.5)(zustand@5.1.1(@types/react@19.3.4)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))':
+  '@fluid-app/portal-sdk@0.1.1484(@hookform/resolvers@5.9.2(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.5))(@preact/signals-core@1.14.3)(@tanstack/react-query@5.108.9(@types/react@19.3.4)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(lucide-react@0.575.0(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)(zod@4.6.5)(zustand@5.1.1(@types/react@19.3.4)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))':
     dependencies:
       '@fluid-app/widget-runtime': 0.1.294(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@hookform/resolvers': 5.9.2(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.5)
@@ -2660,7 +2660,7 @@ snapshots:
       baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.514
-      node-releases: 2.0.70
+      node-releases: 2.0.71
       update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
   caniuse-lite@1.0.30001835: {}
@@ -2989,7 +2989,7 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  node-releases@2.0.70: {}
+  node-releases@2.0.71: {}
 
   npm-run-path@5.3.0:
     dependencies:
